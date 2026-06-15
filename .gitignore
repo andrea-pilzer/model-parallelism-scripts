@@ -1,0 +1,5 @@
+logs/*.out
+logs/*.err
+logs/checkpoints/
+__pycache__/
+*.pyc
